@@ -1,0 +1,4 @@
+# Data files are too large for GitHub and stay in a local folder
+*.csv
+.ipynb_checkpoints/
+__pycache__/
